@@ -1,0 +1,435 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e5]:
+    - navigation [ref=e7]:
+      - img
+      - img
+      - img
+      - navigation [ref=e8]:
+        - list [ref=e9]:
+          - listitem [ref=e10]:
+            - link [ref=e11] [cursor=pointer]:
+              - /url: "#/home"
+              - generic [ref=e14]: 
+              - generic [ref=e15]: Explore
+          - listitem [ref=e16]:
+            - link [ref=e17] [cursor=pointer]:
+              - /url: "#/dashboard"
+              - generic [ref=e20]: 
+              - generic [ref=e21]: Home
+          - listitem [ref=e22]:
+            - link [ref=e23] [cursor=pointer]:
+              - /url: "#/bots/repository"
+              - generic [ref=e26]: 
+              - generic [ref=e27]: Automation
+          - listitem [ref=e28]:
+            - button [ref=e29] [cursor=pointer]:
+              - generic [ref=e32]: 
+              - generic [ref=e34]: 
+              - generic [ref=e35]: AI
+            - listitem [ref=e36]:
+              - link [ref=e37] [cursor=pointer]:
+                - /url: "#/modules/cognitive/iqbot/pages/learning-instances"
+                - generic [ref=e39]: Document Automation
+          - listitem [ref=e40]:
+            - button [ref=e41] [cursor=pointer]:
+              - generic [ref=e44]: 
+              - generic [ref=e46]: 
+              - generic [ref=e47]: Activity
+            - listitem [ref=e48]:
+              - link [ref=e49] [cursor=pointer]:
+                - /url: "#/activity/inprogress"
+                - generic [ref=e51]: In progress
+            - listitem [ref=e52]:
+              - link [ref=e53] [cursor=pointer]:
+                - /url: "#/activity/historical"
+                - generic [ref=e55]: Historical
+            - listitem [ref=e56]
+            - listitem [ref=e57]:
+              - link [ref=e58] [cursor=pointer]:
+                - /url: /botinsight/
+                - generic [ref=e60]: Insights
+                - generic [ref=e61]: 
+          - listitem [ref=e62]:
+            - button [ref=e63] [cursor=pointer]:
+              - generic [ref=e66]: 
+              - generic [ref=e68]: 
+              - generic [ref=e69]: Manage
+            - listitem [ref=e70]:
+              - link [ref=e71] [cursor=pointer]:
+                - /url: "#/devices/mydevices"
+                - generic [ref=e73]: Devices
+            - listitem [ref=e74]
+            - listitem [ref=e75]:
+              - link [ref=e76] [cursor=pointer]:
+                - /url: "#/bots/globalvalues"
+                - generic [ref=e78]: Global values
+            - listitem [ref=e79]:
+              - link [ref=e80] [cursor=pointer]:
+                - /url: "#/bots/credentials"
+                - generic [ref=e82]: Credentials
+            - listitem [ref=e83]:
+              - link [ref=e84] [cursor=pointer]:
+                - /url: "#/bots/packages"
+                - generic [ref=e86]: Packages
+          - listitem [ref=e87]:
+            - button [ref=e88] [cursor=pointer]:
+              - generic [ref=e91]: 
+              - generic [ref=e93]: 
+              - generic [ref=e94]: Administration
+            - listitem [ref=e95]:
+              - link [ref=e96] [cursor=pointer]:
+                - /url: "#/admin/users"
+                - generic [ref=e98]: Users
+      - navigation [ref=e99]:
+        - button [ref=e102] [cursor=pointer]:
+          - generic [ref=e106]: CI
+          - generic [ref=e107]: csai22032@glbitm.ac.in
+        - generic [ref=e108]:
+          - button [expanded] [ref=e109] [cursor=pointer]
+          - button [ref=e111] [cursor=pointer]:
+            - generic [ref=e112]:
+              - generic: 
+          - button [ref=e114] [cursor=pointer]:
+            - generic [ref=e115]:
+              - img:
+                - generic: 
+                - generic:
+                  - generic:
+                    - img
+    - generic [ref=e116]:
+      - banner [ref=e117]:
+        - generic [ref=e118]:
+          - generic [ref=e120]: 
+          - generic [ref=e121]:
+            - link [ref=e122] [cursor=pointer]:
+              - /url: https://info.automationanywhere.com/community-edition-upgrade.html
+              - text: Upgrade to Enterprise
+            - generic [ref=e123]: 
+            - text: Advanced automation capabilities to unleash your organization’s full potential.
+          - generic [ref=e125] [cursor=pointer]: 
+      - main [ref=e127]:
+        - heading [level=1] [ref=e129]:
+          - generic [ref=e130]:
+            - generic [ref=e132]: Automation
+            - generic [ref=e134]:
+              - generic:
+                - generic:
+                  - button [ref=e138] [cursor=pointer]:
+                    - generic:
+                      - generic: 
+                    - generic [ref=e140]: Create
+                    - generic:
+                      - generic: 
+                  - button [ref=e144] [cursor=pointer]:
+                    - generic:
+                      - generic: 
+                    - generic [ref=e146]: Manage
+                    - generic:
+                      - generic: 
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - button:
+                        - generic: 
+        - generic [ref=e150]:
+          - generic [ref=e152]:
+            - generic [ref=e153]:
+              - generic [ref=e155]: Folders
+              - button [ref=e156] [cursor=pointer]:
+                - generic [ref=e157]: 
+            - generic [ref=e158]:
+              - button [ref=e161] [cursor=pointer]:
+                - generic [ref=e162]: 
+              - button [ref=e163]:
+                - generic [ref=e166]: 
+                - generic [ref=e168]: Bots
+              - button [ref=e171] [cursor=pointer]:
+                - generic [ref=e172]: 
+            - button [ref=e175] [cursor=pointer]:
+              - generic [ref=e178]: 
+              - generic [ref=e180]: Bot Store
+          - button [ref=e183]
+          - generic [ref=e185]:
+            - generic [ref=e187] [cursor=pointer]:
+              - checkbox [checked]:
+                - checkbox [checked]
+                - generic: 
+              - generic [ref=e188]: Search within subfolders
+            - generic [ref=e189]:
+              - generic [ref=e191]:
+                - generic [ref=e192]:
+                  - region [ref=e193]
+                  - generic [ref=e195] [cursor=pointer]:
+                    - textbox [ref=e198]
+                    - generic [ref=e205]: Name
+                    - button [ref=e207]:
+                      - generic [ref=e208]: 
+                - textbox [ref=e212]:
+                  - /placeholder: Search
+              - generic [ref=e213]:
+                - region [ref=e214]:
+                  - generic [ref=e215]:
+                    - generic [ref=e217]: Files and folders
+                    - generic [ref=e219]: (7)
+                    - button [ref=e220] [cursor=pointer]:
+                      - generic [ref=e221]: 
+                    - button [ref=e222] [cursor=pointer]:
+                      - generic [ref=e223]: 
+                    - button [ref=e224] [cursor=pointer]:
+                      - generic [ref=e225]: 
+                    - button [ref=e226] [cursor=pointer]:
+                      - generic [ref=e227]: 
+                    - button [ref=e228] [cursor=pointer]:
+                      - generic [ref=e229]: 
+                    - button [ref=e230] [cursor=pointer]:
+                      - generic [ref=e231]: 
+                - generic [ref=e233]:
+                  - generic [ref=e235]:
+                    - generic [ref=e240] [cursor=pointer]:
+                      - checkbox:
+                        - checkbox
+                    - generic [ref=e244] [cursor=pointer]:
+                      - generic [ref=e246]: Type
+                      - generic [ref=e248]: 
+                    - generic [ref=e252] [cursor=pointer]:
+                      - generic [ref=e254]: Name
+                      - generic [ref=e256]: 
+                    - generic [ref=e262]: Folder path
+                    - generic [ref=e268] [cursor=pointer]: Status
+                    - generic [ref=e274]: Platform
+                    - generic [ref=e280]: Size
+                    - generic [ref=e286] [cursor=pointer]: Last modified
+                    - generic [ref=e292]: Modified by
+                  - generic [ref=e297]:
+                    - generic [ref=e298]:
+                      - generic [ref=e302] [cursor=pointer]:
+                        - checkbox:
+                          - checkbox
+                      - generic [ref=e305]:
+                        - generic:
+                          - generic: 
+                        - generic [ref=e308]: Folder
+                      - link [ref=e311] [cursor=pointer]:
+                        - /url: "#/bots/repository/private/folders/32231265"
+                        - text: Document Workspace Processes
+                      - generic [ref=e315]: Bots
+                      - generic [ref=e319]: N/A
+                      - generic [ref=e323]: N/A
+                      - generic [ref=e327]: N/A
+                      - generic [ref=e330]: 1 day ago
+                      - generic [ref=e333]:
+                        - generic [ref=e335]: CI
+                        - generic [ref=e337]: csai22032@glbitm.ac.in
+                      - button [ref=e339] [cursor=pointer]:
+                        - generic [ref=e340]: 
+                    - generic [ref=e341]:
+                      - generic [ref=e345] [cursor=pointer]:
+                        - checkbox:
+                          - checkbox
+                      - generic [ref=e348]:
+                        - generic:
+                          - generic: 
+                        - generic [ref=e351]: Folder
+                      - link [ref=e354] [cursor=pointer]:
+                        - /url: "#/bots/repository/private/folders/32231264"
+                        - text: Sample bots
+                      - generic [ref=e358]: Bots
+                      - generic [ref=e362]: N/A
+                      - generic [ref=e366]: N/A
+                      - generic [ref=e370]: N/A
+                      - generic [ref=e373]: 1 day ago
+                      - generic [ref=e376]:
+                        - generic [ref=e378]: CI
+                        - generic [ref=e380]: csai22032@glbitm.ac.in
+                      - button [ref=e382] [cursor=pointer]:
+                        - generic [ref=e383]: 
+                    - generic [ref=e384]:
+                      - generic [ref=e388] [cursor=pointer]:
+                        - checkbox:
+                          - checkbox
+                      - generic [ref=e391]:
+                        - generic:
+                          - generic: 
+                        - generic [ref=e394]: Task Bot
+                      - link [ref=e397] [cursor=pointer]:
+                        - /url: "#/bots/repository/private/files/task/32232128/edit"
+                        - text: bhumi
+                      - generic [ref=e401]: Bots
+                      - generic [ref=e405]: New
+                      - generic [ref=e409]: Windows
+                      - generic [ref=e413]: 477 Bytes
+                      - generic [ref=e416]: 1 day ago
+                      - generic [ref=e419]:
+                        - generic [ref=e421]: CI
+                        - generic [ref=e423]: csai22032@glbitm.ac.in
+                      - button [ref=e425] [cursor=pointer]:
+                        - generic [ref=e426]: 
+                    - generic [ref=e427]:
+                      - generic [ref=e431] [cursor=pointer]:
+                        - checkbox:
+                          - checkbox
+                      - generic [ref=e434]:
+                        - generic:
+                          - generic: 
+                        - generic [ref=e437]: Task Bot
+                      - link [ref=e440] [cursor=pointer]:
+                        - /url: "#/bots/repository/private/files/task/32234123/edit"
+                        - text: MessageBox_Task_01
+                      - generic [ref=e444]: Bots
+                      - generic [ref=e448]: New
+                      - generic [ref=e452]: Windows
+                      - generic [ref=e456]: 477 Bytes
+                      - generic [ref=e459]: 5 hours ago
+                      - generic [ref=e462]:
+                        - generic [ref=e464]: CI
+                        - generic [ref=e466]: csai22032@glbitm.ac.in
+                      - button [ref=e468] [cursor=pointer]:
+                        - generic [ref=e469]: 
+                    - generic [ref=e470]:
+                      - generic [ref=e474] [cursor=pointer]:
+                        - checkbox:
+                          - checkbox
+                      - generic [ref=e477]:
+                        - generic:
+                          - generic: 
+                        - generic [ref=e480]: Task Bot
+                      - link [ref=e483] [cursor=pointer]:
+                        - /url: "#/bots/repository/private/files/task/32234858/edit"
+                        - text: MessageBox_Task_012
+                      - generic [ref=e487]: Bots
+                      - generic [ref=e491]: New
+                      - generic [ref=e495]: Windows
+                      - generic [ref=e499]: 477 Bytes
+                      - generic [ref=e502]: 1 hour ago
+                      - generic [ref=e505]:
+                        - generic [ref=e507]: CI
+                        - generic [ref=e509]: csai22032@glbitm.ac.in
+                      - button [ref=e511] [cursor=pointer]:
+                        - generic [ref=e512]: 
+                    - generic [ref=e513]:
+                      - generic [ref=e517] [cursor=pointer]:
+                        - checkbox:
+                          - checkbox
+                      - generic [ref=e520]:
+                        - generic:
+                          - generic: 
+                        - generic [ref=e523]: Task Bot
+                      - link [ref=e526] [cursor=pointer]:
+                        - /url: "#/bots/repository/private/files/task/32234883/edit"
+                        - text: MessageBox_Task_013
+                      - generic [ref=e530]: Bots
+                      - generic [ref=e534]: New
+                      - generic [ref=e538]: Windows
+                      - generic [ref=e542]: 477 Bytes
+                      - generic [ref=e545]: 1 hour ago
+                      - generic [ref=e548]:
+                        - generic [ref=e550]: CI
+                        - generic [ref=e552]: csai22032@glbitm.ac.in
+                      - button [ref=e554] [cursor=pointer]:
+                        - generic [ref=e555]: 
+                    - generic [ref=e556]:
+                      - generic [ref=e560] [cursor=pointer]:
+                        - checkbox:
+                          - checkbox
+                      - generic [ref=e563]:
+                        - generic:
+                          - generic: 
+                        - generic [ref=e566]: Task Bot
+                      - link [ref=e569] [cursor=pointer]:
+                        - /url: "#/bots/repository/private/files/task/32234814/edit"
+                        - text: MessageBox_Task_02
+                      - generic [ref=e573]: Bots
+                      - generic [ref=e577]: New
+                      - generic [ref=e581]: Windows
+                      - generic [ref=e585]: 477 Bytes
+                      - generic [ref=e588]: 2 hours ago
+                      - generic [ref=e591]:
+                        - generic [ref=e593]: CI
+                        - generic [ref=e595]: csai22032@glbitm.ac.in
+                      - button [ref=e597] [cursor=pointer]:
+                        - generic [ref=e598]: 
+              - navigation [ref=e599]:
+                - generic [ref=e600]:
+                  - generic [ref=e602]:
+                    - region [ref=e603]
+                    - generic [ref=e605] [cursor=pointer]:
+                      - textbox [ref=e608]
+                      - generic [ref=e615]: "100"
+                      - button [ref=e617]:
+                        - generic [ref=e618]: 
+                  - generic [ref=e619]: per page
+  - dialog:
+    - generic [ref=e622]:
+      - banner [ref=e623]:
+        - heading "Create Task Bot Cancel Create & edit" [level=1] [ref=e624]:
+          - generic [ref=e625]:
+            - generic "Create Task Bot" [ref=e627]
+            - generic [ref=e629]:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - button:
+                        - generic: 
+          - generic [ref=e630]:
+            - button "Cancel" [ref=e632] [cursor=pointer]:
+              - generic [ref=e634]: Cancel
+            - button "Create & edit" [active] [ref=e636] [cursor=pointer]:
+              - generic "Create & edit" [ref=e638]
+      - generic [ref=e644]:
+        - generic [ref=e648]:
+          - banner [ref=e649]:
+            - generic [ref=e650]:
+              - generic [ref=e651]:
+                - img [ref=e652]
+                - generic [ref=e655]: 
+              - generic [ref=e656]: Unable to create a file or folder with the name MessageBox_Task_01
+          - generic [ref=e657]:
+            - paragraph [ref=e658]: A file or folder with that name already exists. To continue, rename the item you are trying to create.
+            - paragraph [ref=e659]: "Code: repository.exception.file.exists"
+        - generic [ref=e661]: Use a Task Bot for desktop and cloud applications. It can be invoked from a Process or another Task Bot.
+        - generic [ref=e662]:
+          - generic [ref=e666]:
+            - generic [ref=e669]: Platform
+            - generic [ref=e671]:
+              - region "Keyboard focus boundary"
+              - radiogroup [ref=e672]:
+                - radio "Windows" [ref=e673] [cursor=pointer]:
+                  - generic [ref=e676]: Windows
+                - radio "macOS" [ref=e677] [cursor=pointer]:
+                  - generic "macOS" [ref=e680]
+          - generic [ref=e681]:
+            - generic [ref=e684]:
+              - generic [ref=e687]: Name
+              - generic [ref=e690]:
+                - region "Keyboard focus boundary"
+                - textbox "Name" [ref=e691]:
+                  - /placeholder: Required
+                  - text: MessageBox_Task_01
+              - generic [ref=e692]: Maximum = 50 characters
+            - generic [ref=e695]:
+              - generic [ref=e698]: Description (optional)
+              - generic [ref=e701]:
+                - region "Keyboard focus boundary"
+                - textbox "Description (optional)" [ref=e702]
+              - generic [ref=e703]: Maximum = 255 characters
+        - generic [ref=e704]:
+          - generic [ref=e707]: Folder
+          - generic [ref=e709]:
+            - generic [ref=e711]:
+              - generic [ref=e714]: 
+              - generic [ref=e715]:
+                - region "Keyboard focus boundary"
+                - textbox "Required" [ref=e716]: \Bots
+              - generic [ref=e719]:
+                - region "Keyboard focus boundary"
+                - button "Show details" [ref=e720] [cursor=pointer]:
+                  - generic [ref=e721]: 
+            - button "Choose…" [ref=e723] [cursor=pointer]
+  - button "Open Resource Center, 9 new notification" [ref=e724] [cursor=pointer]:
+    - generic [ref=e726]: "9"
+```
